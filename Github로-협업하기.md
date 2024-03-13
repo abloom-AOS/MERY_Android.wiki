@@ -226,4 +226,4 @@ feature 브랜치에서 작업하는 부분만 신경씁시다!
 
 ## 5) 이슈 반영(Merge)
 
-`Approve` 리뷰를 받은 코드에 대해 PR 작성자가 직접 merge 합니다.
+`Approve` 리뷰를 받은 코드에 대해 PR 작성자가 직접 merge 합니다. merge 후 브랜치를 삭제합니다.
